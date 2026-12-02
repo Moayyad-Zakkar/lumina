@@ -37,7 +37,7 @@ export default function PatientShell({ backTo, title, subtitle, showLogo = false
             aria-label={t('patientTracking.back')}
             className="flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-sm"
           >
-            <FeatherArrowLeft className="h-5 w-5 text-brand-600 rtl:rotate-180" />
+            <FeatherArrowLeft className="h-5 text-brand-600 rtl:rotate-180" />
           </Link>
         ) : (
           <span />
@@ -55,7 +55,7 @@ export default function PatientShell({ backTo, title, subtitle, showLogo = false
               title={t('patientTracking.signOut')}
               className="flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-sm"
             >
-              <FeatherLogOut className="h-5 w-5 text-brand-600 rtl:rotate-180" />
+              <FeatherLogOut className="h-5 text-brand-600 rtl:rotate-180" />
             </button>
           )}
           <LanguageSwitcher />
